@@ -46,7 +46,7 @@ function App() {
 
   const fetchStats = async () => {
     try {
-      const response = await axios.get('http://localhost:3001/api/stats');
+      const response = await axios.get('https://smart-energy-app-wj67.onrender.com/api/stats');
       setStats(response.data);
       setError(null);
     } catch (err) {
